@@ -17,10 +17,10 @@ REGION = os.environ.get("AWS_REGION", "ap-south-1")
 dynamodb = boto3.resource('dynamodb', region_name=REGION)
 sns = boto3.client('sns', region_name=REGION)
 
-users_table = dynamodb.Table('travel-Users')
-bookings_table = dynamodb.Table('Bookings')
+users_table = dynamodb.Table('travel-users')
+bookings_table = dynamodb.Table('bookings')
 
-SNS_TOPIC_ARN = "arn:aws:sns:ap-south-1:661781712156:TravelGoNotifications"
+SNS_TOPIC_ARN = "arn:aws:sns:ap-south-1:661781712156:sadnotifications"
 
 # ---------------- STATIC DATA ----------------
 bus_data = [
